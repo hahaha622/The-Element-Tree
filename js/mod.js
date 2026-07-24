@@ -24,7 +24,6 @@ let changelog = `
 
 <br><br><h3>0.1β-4α</h3>
 <br>change the version notation
-<br>add some info
 <br>rewrite most of the code
 <br>update to A X upgrade
 
