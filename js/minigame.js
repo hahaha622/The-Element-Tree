@@ -457,6 +457,7 @@ addLayer("mini", {
         },
     },
     update(diff){
+        if(layers.mini.layerShown()&&!player.mini.unlocked)player.mini.unlocked = true
         layers.mini.A.update(diff)
     },
     passiveGeneration: new Decimal(1),
