@@ -32,7 +32,7 @@ addLayer("t", {
                 let ls = Object.keys(layers)
                 for(id in ls){
                     let lr = ls[id]
-                    if(!(tmp[lr].startData == undefined)){
+                    if(!(layers[lr].startData == undefined)){
                         let a = tmp[lr].startData()
                         a = Object.keys(a)
                         for(let i = 0;i<a.length;i++){
