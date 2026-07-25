@@ -33,7 +33,7 @@ addLayer("t", {
                 for(id in ls){
                     let lr = ls[id]
                     if(!(layers[lr].startData == undefined)){
-                        let a = tmp[lr].startData()
+                        let a = layers[lr].startData()
                         a = Object.keys(a)
                         for(let i = 0;i<a.length;i++){
                             let num = player[lr][a[i]]
@@ -41,7 +41,7 @@ addLayer("t", {
                         }
                     }
                     if(!(layers[lr].buyables == undefined)){
-                        a = tmp[lr].buyables
+                        a = layers[lr].buyables
                         a = Object.keys(a)
                         for(i = 0;i<a.length;i++){
                             let num = player[lr].buyables[a[i]]
