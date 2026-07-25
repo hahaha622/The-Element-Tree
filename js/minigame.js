@@ -4,7 +4,7 @@ addLayer("mini", {
     position: 2, // Horizontal position within a row. By default it uses the layer id and sorts in alphabetical order
     startData(){
         return {
-            unlocked: false,
+            unlocked: true,
     		points: decimalZero,
     		A:decimalZero,
         }
