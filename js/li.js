@@ -1,5 +1,5 @@
 addLayer("li", {
-    name: "lithum", // This is optional, only used in a few places, If absent it just uses the layer id.
+    name: "lithium", // This is optional, only used in a few places, If absent it just uses the layer id.
     symbol: "Li", // This appears on the layer's node. Default is the id with the first letter capitalized
     position: 0, // Horizontal position within a row. By default it uses the layer id and sorts in alphabetical order
     startData(){
@@ -10,7 +10,7 @@ addLayer("li", {
     },
     color: "#CC7EFC",
     requires: new Decimal("1e153"), // Can be a function that takes requirement increases into account
-    resource: "lithum", // Name of prestige currency
+    resource: "lithium", // Name of prestige currency
     baseResource: "helium", // Name of resource prestige is based on
     baseAmount() {return player.he.points}, // Get the current amount of baseResource
     type: "none", // normal: cost to gain currency depends on amount gained. static: cost depends on how much you already have
@@ -71,16 +71,16 @@ addLayer("li", {
     },
     upgrades: {
         11: {
-            title: "lithum I",
-            description: "unlock lithum effect,hydrogen point softcap strength/2",
+            title: "lithium I",
+            description: "unlock lithium effect,hydrogen point softcap strength/2",
             cost: new Decimal('10'),
             effect(){
                 return new Decimal(0.5)
             },
         },
         12: {
-            title: "lithum II",
-            description: "lithum gain is squared",
+            title: "lithium II",
+            description: "lithium gain is squared",
             cost: new Decimal('100'),
             effect(){
                 return new Decimal(2)
@@ -90,7 +90,7 @@ addLayer("li", {
             },
         },
         13: {
-            title: "lithum III",
+            title: "lithium III",
             description: "helium XIV also effect 3rd hydrogen softcap,hydrogen point softcap is more weak(dilate to ^0.6 -> dilate to ^0.65)",
             cost: new Decimal('500'),
             effect(){
@@ -101,7 +101,7 @@ addLayer("li", {
             },
         },
         14: {
-            title: "lithum IV",
+            title: "lithium IV",
             description: "uncap hydrogen VIII,also affect effect booster,cube it,and finally stella III also effect 4th hydrogen softcap",
             cost: new Decimal('30000'),
             effect(){
@@ -112,7 +112,7 @@ addLayer("li", {
             },
         },
         15: {
-            title: "lithum V",
+            title: "lithium V",
             description: "remove 3rd hydrogen softcap,hydrogen^2,unlock a minigame",
             cost: new Decimal('100000'),
             effect(){
