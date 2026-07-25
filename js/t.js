@@ -40,7 +40,7 @@ addLayer("t", {
                             if(num instanceof Decimal) player[lr][a[i]] = decimalZero
                         }
                     }
-                    if(!(tmp[lr].buyables == undefined)){
+                    if(!(layers[lr].buyables == undefined)){
                         a = tmp[lr].buyables
                         a = Object.keys(a)
                         for(i = 0;i<a.length;i++){
