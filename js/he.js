@@ -173,7 +173,7 @@ addLayer("he", {
         },
         24: {
             title: "helium IX",
-            description: "storage all your hydrogen gain to your stella and dosen't spend,disable the first stella clickable",
+            description: "storage all your hydrogen gain to your stella without spend,disable the first stella clickable",
             cost: new Decimal('5e9'),
             unlocked() {
             return hasUpgrade('he', 23)
@@ -181,7 +181,7 @@ addLayer("he", {
         },
         25: {
             title: "helium X",
-            description: "the second clickables effect always apply,dosen't spend storaged  hydrogen,disable it,gain 10x helium,unlock a hydrogen upgrade",
+            description: "the second clickables effect always apply without spend,disable it,gain 10x helium,unlock a hydrogen upgrade",
             cost: new Decimal('1e10'),
             effect: new Decimal(10),
             unlocked() {
@@ -237,7 +237,7 @@ addLayer("he", {
             },
         },
         35: {
-            title: "helium XIV",
+            title: "helium XV",
             description: "unlock lithum,4th hydrogen softcap start is 1e2000,3th hydrogen softcap is weaker(^0.01->^0.1)!!",
             cost: new Decimal('1e132'),
             effect (){
