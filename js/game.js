@@ -351,6 +351,7 @@ function gameLoop(diff) {
 			player[layer].resetTime += diff
 			if (tmp[layer].passiveGeneration) generatePoints(layer, diff*tmp[layer].passiveGeneration);
 			if (layers[layer].update) layers[layer].update(diff);
+			if(tmp[layer] && tmp[layer].type == "none" &&(player[layer].unlocked||(tmp[layer].baseAmount.gte(tmp[layer].requires) && tmp[layer].layerShown))) player[layer].unlocked = true
 		}
 	}
 
@@ -360,6 +361,7 @@ function gameLoop(diff) {
 			player[layer].resetTime += diff
 			if (tmp[layer].passiveGeneration) generatePoints(layer, diff*tmp[layer].passiveGeneration);
 			if (layers[layer].update) layers[layer].update(diff);
+			if(tmp[layer] && tmp[layer].type == "none" &&(player[layer].unlocked||(tmp[layer].baseAmount.gte(tmp[layer].requires) && tmp[layer].layerShown))) player[layer].unlocked = true
 		}
 	}	
 

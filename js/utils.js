@@ -240,7 +240,7 @@ function nodeShown(layer) {
 }
 
 function layerunlocked(layer) {
-	if (tmp[layer] && tmp[layer].type == "none") return (player[layer].unlocked)
+	if (tmp[layer] && tmp[layer].type == "none") return (player[layer].unlocked) || (tmp[layer].baseAmount.gte(tmp[layer].requires) && tmp[layer].layerShown)
 	return LAYERS.includes(layer) && (player[layer].unlocked || (tmp[layer].canReset && tmp[layer].layerShown))
 }
 
