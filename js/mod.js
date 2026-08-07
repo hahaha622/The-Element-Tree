@@ -2,7 +2,7 @@ let modInfo = {
 	name: "The Element Tree",
 	author: "hahaha",
 	pointsName: "points",
-	modFiles: ['minigame.js', "h.js", "he.js", "li.js", "tree.js", "t.js"],
+	modFiles: ['minigame.js', "h.js", "he.js", "li.js", "tree.js", "t.js", "base64.js"],
 
 	discordName: "Visit author",
 	discordLink: "https://b23.tv/xM5Rats",
